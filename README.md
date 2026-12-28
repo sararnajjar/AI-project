@@ -11,8 +11,6 @@ Login Data Set for Risk-Based Authentication (Wiefling et al., 2022), 31.3 milli
 - Download (1.1 GB zip, 9 GB unzipped): https://github.com/das-group/rba-dataset/releases
 - Zenodo record: https://doi.org/10.5281/zenodo.6782156
 
-The dataset is not stored in this repository. The authors state that its values are synthesized from real logins, so it must not be used in production systems.
-
 ## How to run
 ```bash
 pip install -r requirements.txt
